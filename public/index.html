@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kannada to English Translator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header>
+        <h1>Kannada → English Translator</h1>
+        <p>Type Kannada text and get an accurate English translation.</p>
+      </header>
+
+      <main>
+        <form id="translateForm">
+          <label for="kannadaText">Kannada text</label>
+          <textarea id="kannadaText" placeholder="ನಮಸ್ಕಾರ..." rows="6" required></textarea>
+          <button type="submit" class="primary">Translate</button>
+        </form>
+
+        <section class="result-card">
+          <h2>English translation</h2>
+          <div id="translationOutput" class="translation-output">Your translation will appear here.</div>
+        </section>
+      </main>
+
+      <footer>
+        <p>Built with Node.js, Express, and a local Kannada dictionary.</p>
+      </footer>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
